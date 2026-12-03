@@ -76,7 +76,7 @@ A Claude skill that generates PRISMA 2020 flow diagrams for systematic reviews d
 
 ## Installation & Usage
 
-1. Download `PRISMA_flow_diagram_generator.skill`
+1. [Download the Claude skill (.skill)](https://github.com/Soyeon-Park-RN/prisma-2020-flow-diagram-claude-skill/raw/refs/heads/main/Ver%202.0_PRISMA_flow_diagram_generator.skill)
 2. In Claude.ai, click "+" in the chat box → Manage skills → Add → Upload skill → upload the downloaded file
 3. Click "+" in the chat box and select the skill — the input form appears
 4. Check the databases you searched and enter the number of records for each
